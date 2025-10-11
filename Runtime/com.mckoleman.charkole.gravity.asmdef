@@ -1,0 +1,17 @@
+{
+    "name": "CharKole.Gravity",
+    "rootNamespace": "",
+    "references": [
+        "GUID:297d4b6730204e140b17c41325469cb9",
+        "GUID:394a4f3d3617ef348a2e3c3ee052f695"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

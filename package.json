@@ -1,0 +1,18 @@
+{
+	"name": "com.mckoleman.charkole.gravity",
+	"version": "0.1.0",
+	"displayName": "CharKole Gravity",
+	"description": "Package for custom gravity. Part of the CharKole package group.",
+	"unity": "6000.0",
+	"author": {
+		"name": "MCKoleman",
+		"url": "https://www.youtube.com/@MCKoleman"
+	},
+	"samples": [
+		{
+			"displayName": "Sample Usage",
+			"description": "Contains a sample of how to use the classes from this package.",
+			"path": "Samples~/Samples"
+		}
+	]
+}

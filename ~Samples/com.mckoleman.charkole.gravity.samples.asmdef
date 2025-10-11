@@ -1,0 +1,16 @@
+{
+    "name": "CharKole.Gravity.Samples",
+    "rootNamespace": "",
+    "references": [
+        "GUID:9fdc8ec3ae4d0e441835f8619e2d84c2"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
