@@ -8,11 +8,5 @@
 		"name": "MCKoleman",
 		"url": "https://www.youtube.com/@MCKoleman"
 	},
-	"samples": [
-		{
-			"displayName": "Sample Usage",
-			"description": "Contains a sample of how to use the classes from this package.",
-			"path": "Samples~/Samples"
-		}
-	]
+	"samples": []
 }
